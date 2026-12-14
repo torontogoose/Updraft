@@ -8,7 +8,7 @@ One 187 KB program for Windows. No installer, no Electron, no background service
 <p align="center"><a href="https://github.com/jasonpantoronto/Updraft/releases/latest"><b>Download the latest release</b></a></p>
 
 <p align="center"><img src="docs/screenshot.png" alt="Updraft settings window" width="760"><br>
-<sub>The settings window (captured from the test build with a simulated cooler, hence "mock" next to the CPU reading).</sub></p>
+<sub>Updraft controlling a llano V12 Ultra: custom fan curve driven by the hottest of CPU and GPU, CPU temperature via PawnIO.</sub></p>
 
 ## Why Updraft exists
 
