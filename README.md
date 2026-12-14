@@ -5,7 +5,7 @@
 <p align="center"><b>A tiny, efficient replacement for Myth.cool, the official app for the llano V12 Ultra laptop cooler.</b><br>
 One 187 KB program for Windows. No installer, no Electron, no background services, no telemetry.</p>
 
-<p align="center"><a href="https://github.com/jasonpantoronto/Updraft/releases/latest"><b>Download the latest release</b></a></p>
+<p align="center"><a href="https://github.com/torontogoose/Updraft/releases/latest"><b>Download the latest release</b></a></p>
 
 <p align="center"><img src="docs/screenshot.png" alt="Updraft settings window" width="760"><br>
 <sub>Updraft controlling a llano V12 Ultra: custom fan curve driven by the hottest of CPU and GPU, CPU temperature via PawnIO.</sub></p>
@@ -81,7 +81,7 @@ two temperatures and talk to the cooler, and Windows' efficiency mode is on whil
 
 1. Close or uninstall Myth.cool; its USB service would fight Updraft over the cooler.
 2. Connect the cooler's USB-C data cable to the laptop.
-3. Download `Updraft.exe` from the [latest release](https://github.com/jasonpantoronto/Updraft/releases/latest)
+3. Download `Updraft.exe` from the [latest release](https://github.com/torontogoose/Updraft/releases/latest)
    and put it in a folder of its own, ideally `C:\Program Files\Updraft\` (see below). Windows SmartScreen
    may warn that the app isn't recognized because it isn't code-signed: click **More info → Run anyway**.
 4. The window should say **Cooler connected**. Closing it keeps Updraft running in the tray; click the tray
